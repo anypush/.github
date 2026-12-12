@@ -1,6 +1,6 @@
 # anypush
 
-Push notifications to your Android phone from scripts, cron, CI and Home Assistant, plus an alert when a job goes quiet.
+Push notifications to your phone from AI agents that ask before they act, and from your scripts, cron and CI, plus an alert when a job goes quiet.
 
 A channel is one address. `curl -d "backup ok" <address>` buzzes your phone. `POST <address>/$?` turns a job's exit status into a silent heartbeat (0) or an alert (anything else).
 
@@ -11,7 +11,8 @@ A channel is one address. `curl -d "backup ok" <address>` buzzes your phone. `PO
 </p>
 
 - **Site:** [anypush.app](https://anypush.app)
-- **Android app:** [Google Play](https://play.google.com/store/apps/details?id=app.anypush)
+- **App:** [Google Play](https://play.google.com/store/apps/details?id=app.anypush) · [App Store](https://apps.apple.com/app/id6843514777) (iPhone)
+- **AI agents:** [anypush.app/ai-agent-approvals](https://anypush.app/ai-agent-approvals)
 - **What a channel's address takes:** [anypush.app/webhooks](https://anypush.app/webhooks)
 
 ## Integrations
