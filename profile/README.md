@@ -19,6 +19,7 @@ A channel is one address. `curl -d "backup ok" <address>` buzzes your phone. `PO
 
 | Repository | What it is |
 |---|---|
+| [anypush-alertmanager](https://github.com/anypush/anypush-alertmanager) | For Prometheus Alertmanager and Grafana: alerts on your phone, Ack makes a silence, share it with your rotation, hand an alert to your agent |
 | [anypush-notify](https://github.com/anypush/anypush-notify) | GitHub Action: a push when a job fails, or a silent heartbeat for a scheduled workflow |
 | [hass-anypush](https://github.com/anypush/hass-anypush) | Home Assistant integration (HACS custom repository) |
 | [n8n-nodes-anypush](https://github.com/anypush/n8n-nodes-anypush) | n8n community node |
