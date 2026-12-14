@@ -5,9 +5,10 @@ Push notifications to your phone from AI agents that ask before they act, and fr
 A channel is one address. `curl -d "backup ok" <address>` buzzes your phone. `POST <address>/$?` turns a job's exit status into a silent heartbeat (0) or an alert (anything else).
 
 <p>
-  <img src="https://raw.githubusercontent.com/anypush/.github/main/profile/inbox.png" width="250" alt="The anypush inbox: a doorbell message from Emma, an urgent overdue alert from the home server, a bank alert and a failed deploy">
-  <img src="https://raw.githubusercontent.com/anypush/.github/main/profile/deploy-failed.png" width="250" alt="An urgent message from CI: Deploy failed, with the step that failed and a button that opens the run on GitHub">
-  <img src="https://raw.githubusercontent.com/anypush/.github/main/profile/channels.png" width="250" alt="The channels in anypush: Front door, Mom's check-in, Home server overdue for 1 hour with an alert sent, Backups, Bank alerts and CI">
+  <img src="https://raw.githubusercontent.com/anypush/.github/main/profile/agent-ask.png" width="200" alt="Claude Code asks in anypush: Deploy v2.3 to production? 214 tests passed, 3 files changed in checkout. Answer by 6:48 PM, with Deploy and Hold buttons">
+  <img src="https://raw.githubusercontent.com/anypush/.github/main/profile/agents.png" width="200" alt="The Agents tab in anypush: Claude Code, Codex, Gemini CLI, Cursor and release-bot, each with what it may send and when it was last used, and Connect">
+  <img src="https://raw.githubusercontent.com/anypush/.github/main/profile/inbox.png" width="200" alt="The anypush inbox: Claude Code asks to deploy, Emma rang the front door, Codex asks to merge a pull request, an urgent overdue alert from the home server and a bank alert">
+  <img src="https://raw.githubusercontent.com/anypush/.github/main/profile/deploy-failed.png" width="200" alt="An urgent message from CI: Deploy failed, with the step that failed and a button that opens the run on GitHub">
 </p>
 
 - **Site:** [anypush.app](https://anypush.app)
